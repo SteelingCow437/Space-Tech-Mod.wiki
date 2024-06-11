@@ -1,0 +1,1 @@
+Welcome to the wiki! This is where you'll find tutorials, recipes, and other information regarding the mod.
